@@ -26,6 +26,6 @@ pour executer cette application sur votre machine :
 
 2. Accéder au dossier  du projet:
    
-   cd "APPLICATIONIMC"
+   cd "APPLICATION CALCUL IMC"
 
 3. Ouvrir le fichier `index.html` dans votre navigateur web (double-cliquez dessus ou utilisez l'extension Live Server de VS Code).
